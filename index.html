@@ -1,0 +1,1760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Utsav Jha — AI, ML &amp; Full-Stack Web Portfolio | B.Tech CSE, DTU</title>
+  <meta
+    name="description"
+    content="Portfolio of Utsav Jha — Computer Science &amp; Engineering undergraduate at Delhi Technological University (DTU), building full-stack web applications and exploring AI &amp; Machine Learning."
+  />
+  <meta name="author" content="Utsav Jha" />
+  <meta name="theme-color" content="#080B14" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Utsav Jha — Curious by nature. Building by choice." />
+  <meta
+    property="og:description"
+    content="CS undergraduate at DTU exploring AI, Machine Learning, and Full-Stack Web Engineering."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/images/avatar-utsav-3d.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Utsav Jha — AI, ML &amp; Web Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Interactive 3D portfolio of Utsav Jha — CS undergrad at DTU, Neural AI member, builder."
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./style.css?v=clean-1" />
+
+  <!-- Structured Data (Strictly Verified Facts) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Utsav Jha",
+      "description": "B.Tech Computer Science and Engineering undergraduate at Delhi Technological University (DTU), India. ICCR Scholar from Nepal exploring Artificial Intelligence, Machine Learning, and Web Development.",
+      "email": "mailto:utsavjha0107@gmail.com",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Delhi Technological University"
+      },
+      "sameAs": [
+        "https://github.com/Utsav-Jha07",
+        "https://www.linkedin.com/in/utsav-jha-abab74370/",
+        "https://www.instagram.com/utsav_bharadvaja/"
+      ]
+    }
+  </script>
+
+  <!-- Animation & Smooth Scroll Libraries (Pinned CDN Versions) -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./script.js?v=clean-2" defer></script>
+</head>
+<body class="is-loading">
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Subtle Film Grain Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Custom Magnetic Cursor (Desktop Fine Pointer Only) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true">
+    <span class="cursor-label"></span>
+  </div>
+
+  <!-- Lightweight Particle Preloader (<= 0.9s, skippable) -->
+  <div class="preloader" id="preloader" role="status" aria-label="Loading portfolio">
+    <div class="preloader-inner">
+      <div class="preloader-orbit">
+        <span class="preloader-core"></span>
+      </div>
+      <div class="preloader-meta">
+        <span class="mono-label">ENTERING UTSAV'S UNIVERSE</span>
+        <span class="preloader-count" id="preloaderCount">00</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Ambient Starfield / Dust Layer -->
+  <canvas id="ambient-stars" class="ambient-stars" aria-hidden="true"></canvas>
+
+  <!-- Subtle Ambient Spacecraft Flybys Layer -->
+  <div class="spacecraft-layer" id="spacecraftLayer" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Hairline & Right Chapter Rail -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <aside class="chapter-rail" aria-label="Section navigation rail">
+    <a href="#hero" class="rail-dot is-active" data-section="hero" aria-label="Jump to Hero">
+      <span class="rail-tooltip">00 · Orbit</span>
+    </a>
+    <a href="#scene-origin" class="rail-dot" data-section="scene-origin" aria-label="Jump to Origin Scene">
+      <span class="rail-tooltip">01 · Origin</span>
+    </a>
+    <a href="#mission" class="rail-dot" data-section="mission" aria-label="Jump to Mission">
+      <span class="rail-tooltip">02 · Mission</span>
+    </a>
+    <a href="#journey" class="rail-dot" data-section="journey" aria-label="Jump to Journey">
+      <span class="rail-tooltip">03 · Journey</span>
+    </a>
+    <a href="#skills" class="rail-dot" data-section="skills" aria-label="Jump to Skills">
+      <span class="rail-tooltip">04 · Skills</span>
+    </a>
+    <a href="#projects" class="rail-dot" data-section="projects" aria-label="Jump to Projects">
+      <span class="rail-tooltip">05 · Work</span>
+    </a>
+    <a href="#beyond" class="rail-dot" data-section="beyond" aria-label="Jump to Beyond Code">
+      <span class="rail-tooltip">06 · Beyond</span>
+    </a>
+    <a href="#contact" class="rail-dot" data-section="contact" aria-label="Jump to Contact">
+      <span class="rail-tooltip">07 · Contact</span>
+    </a>
+  </aside>
+
+  <!-- Floating Glass Pill Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a href="#hero" class="nav-brand" data-cursor="ORBIT">
+        <span class="brand-mark">UJ</span>
+        <span class="brand-name">Utsav Jha</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#journey" class="nav-link">Journey</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#beyond" class="nav-link">Beyond Code</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="nav-cta" data-magnetic data-cursor="SAY HI">
+          Let's Connect
+        </a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Fullscreen Glass Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <span class="mono-label">NAVIGATION</span>
+      <ul class="mobile-nav-list">
+        <li><a href="#hero" class="mobile-nav-link"><span>00</span> Home</a></li>
+        <li><a href="#scene-origin" class="mobile-nav-link"><span>01</span> The Origin</a></li>
+        <li><a href="#journey" class="mobile-nav-link"><span>02</span> My Journey</a></li>
+        <li><a href="#achievements" class="mobile-nav-link"><span>03</span> Achievements</a></li>
+        <li><a href="#skills" class="mobile-nav-link"><span>04</span> Skills Universe</a></li>
+        <li><a href="#projects" class="mobile-nav-link"><span>05</span> Projects</a></li>
+        <li><a href="#beyond" class="mobile-nav-link"><span>06</span> Beyond Code</a></li>
+        <li><a href="#contact" class="mobile-nav-link"><span>07</span> Contact</a></li>
+      </ul>
+      <div class="mobile-menu-footer">
+        <a href="https://github.com/Utsav-Jha07" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/utsav-jha-abab74370/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://www.instagram.com/utsav_bharadvaja/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="./assets/Utsav-Jha-Resume.pdf" class="js-resume-link" download>Resume ↓</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- =================================================================
+         01. HERO SECTION — Cinematic Dive Into Utsav's PC → Digital Universe
+         ================================================================= -->
+    <section class="hero-portal-track" id="hero" aria-label="Introduction — Enter Utsav's PC">
+      <div class="hero-sticky">
+
+        <!-- LAYER A: Clean Opening Studio Hero (No rotation, no zoom, non-overlapping 3s CTA pop-up) -->
+        <div class="portal-photo-stage clean-studio-stage" id="portalPhotoStage">
+          <div class="portal-ambient-bg"></div>
+
+          <!-- Upper Dedicated Image Area (button NEVER overlaps the image!) -->
+          <div class="clean-hero-media" id="portalPhotoFrame">
+            <div class="clean-hero-top-badge">
+              <span class="status-dot"></span>
+              <span class="mono-label">B.TECH CSE · DTU · AI &amp; FULL-STACK</span>
+            </div>
+            <img
+              src="./assets/images/hero-studio-back.jpg"
+              alt="Utsav Jha working on his clean silver MacBook Air in his coding studio"
+              class="clean-hero-img"
+              loading="eager"
+              decoding="async"
+            />
+          </div>
+
+          <!-- Dedicated Bottom Action Dock (pops in smoothly after 3 seconds — zero overlap!) -->
+          <div class="clean-hero-dock" id="portalIntroOverlay">
+            <div class="clean-dock-inner">
+              <div class="portal-bottom-text">
+                <span class="mono-label text-blue">WELCOME TO UTSAV'S STUDIO</span>
+                <p class="portal-caption">Where ideas compile into reality.</p>
+              </div>
+              <div class="portal-bottom-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary clean-explore-btn"
+                  id="btnEnterScreen"
+                  data-magnetic
+                  data-cursor="ENTER"
+                >
+                  <span>Explore About Me</span>
+                  <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+                    <path d="M4 10h12m0 0-4.5-4.5M16 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LAYER B: Subtle Electric-Blue/Violet Portal Bloom During Screen Transition -->
+        <div class="portal-flash" id="portalFlash" aria-hidden="true"></div>
+
+        <!-- LAYER C: Inside the PC Screen — Hero Identity & Interactive 3D Sphere -->
+        <div class="hero-universe" id="heroUniverse">
+          <!-- Subtle Ambient Glows -->
+          <div class="ambient-glow glow-blue hero-glow-1" aria-hidden="true"></div>
+          <div class="ambient-glow glow-violet hero-glow-2" aria-hidden="true"></div>
+
+          <!-- Interactive 3D Perspective Particle Sphere Canvas -->
+          <div class="hero-canvas-wrap">
+            <canvas
+              id="hero-sphere"
+              class="hero-sphere-canvas"
+              aria-label="Interactive glowing 3D particle sphere representing Utsav's digital universe"
+              data-cursor="PULSE"
+            ></canvas>
+            <div class="sphere-hint mono-label" aria-hidden="true">
+              <span class="pulse-dot-sm"></span> MOVE OR CLICK TO PULSE
+            </div>
+          </div>
+
+          <div class="container hero-container hero-split" id="hero-info">
+            <div class="hero-content">
+              <div class="hero-eyebrow hero-pop">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span class="mono-label">AI · MACHINE LEARNING · FULL-STACK WEB</span>
+              </div>
+
+              <h1 class="hero-title hero-pop" aria-label="Utsav Jha">
+                <span class="hero-title-line">
+                  <span class="hero-reveal-inner">UTSAV</span>
+                </span>
+                <span class="hero-title-line">
+                  <span class="hero-reveal-inner text-gradient">JHA</span>
+                </span>
+              </h1>
+
+              <p class="hero-tagline hero-pop">
+                Curious by nature. <span class="tagline-accent">Building by choice.</span>
+              </p>
+
+              <p class="hero-intro hero-pop">
+                Computer Science undergraduate at Delhi Technological University. Tackling AI &amp;
+                ML problems, crafting full-stack web apps, and shipping technology for tomorrow.
+              </p>
+
+              <!-- Three Verified Tech-First Highlight Chips -->
+              <div class="hero-highlights hero-pop" role="list" aria-label="Key highlights">
+                <div class="highlight-chip" role="listitem">
+                  <span class="chip-value">Neural AI</span>
+                  <span class="chip-label">DTU AI / ML Society</span>
+                </div>
+                <div class="highlight-chip" role="listitem">
+                  <span class="chip-value">Full-Stack &amp; ML</span>
+                  <span class="chip-label">Python · Node · Express</span>
+                </div>
+                <div class="highlight-chip" role="listitem">
+                  <span class="chip-value">4.0/4.0 GPA</span>
+                  <span class="chip-label">Grade 10 · ICCR Scholar</span>
+                </div>
+              </div>
+
+              <!-- Primary, Secondary & Resume CTAs -->
+              <div class="hero-cta-row hero-pop">
+                <a href="#projects" class="btn btn-primary" data-magnetic data-cursor="VIEW WORK">
+                  <span>Explore My Work</span>
+                  <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+                    <path d="M4 10h12m0 0-4.5-4.5M16 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+
+                <a href="#contact" class="btn btn-glass" data-magnetic data-cursor="CONNECT">
+                  <span>Let's Connect</span>
+                </a>
+
+                <a
+                  href="./assets/Utsav-Jha-Resume.pdf"
+                  class="btn btn-text js-resume-link"
+                  data-cursor="PDF"
+                  download
+                >
+                  <svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+                    <path d="M10 3.5v9.5m0 0 3.5-3.5M10 13 6.5 9.5M4 16h12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>Download My Resume</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-avatar-showcase hero-pop" aria-label="3D stylized portrait of Utsav Jha">
+              <div class="hero-avatar-glow" aria-hidden="true"></div>
+              <div class="hero-avatar-card">
+                <img
+                  src="./assets/images/avatar-utsav-3d.jpg"
+                  alt="3D stylized avatar of Utsav Jha wearing matte-black over-ear headphones and a grey oversized T-shirt"
+                  class="hero-avatar-img"
+                  loading="eager"
+                  decoding="async"
+                />
+                <div class="hero-avatar-ring" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Replay Desk Dive + Scroll Cue -->
+          <button
+            type="button"
+            class="replay-dive-btn mono-label"
+            id="btnReplayDive"
+            data-cursor="REPLAY"
+            aria-label="Replay zoom animation from desk"
+          >
+            ↺ BACK TO DESK
+          </button>
+
+          <a href="#scene-origin" class="hero-scroll-cue" aria-label="Scroll to explore my journey">
+            <span class="mono-label">EXPLORE MY JOURNEY</span>
+            <span class="scroll-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         02. CINEMATIC SCENE 01 — THE ORIGIN (Scroll-Scrub + Procedural Fallback)
+         ================================================================= -->
+    <section
+      class="scene-track"
+      id="scene-origin"
+      data-scene="origin"
+      aria-label="Scene 01: The Origin — Where Everything Begins"
+    >
+      <div class="scene-sticky">
+        <video
+          class="scene-video"
+          data-scene-video="origin"
+          muted
+          playsinline
+          preload="metadata"
+          aria-hidden="true"
+        ></video>
+        <canvas class="scene-canvas" id="canvas-scene-origin" aria-hidden="true"></canvas>
+        <div class="scene-vignette" aria-hidden="true"></div>
+
+        <!-- Subtle Scene Badge (Tech-First Focus) -->
+        <div class="scene-hud">
+          <div class="scene-badge mono-label">
+            <span class="pulse-dot-sm"></span>
+            <span>SCENE 01 / 03 — CODE &amp; CURIOSITY</span>
+          </div>
+          <div class="scene-coords mono-label">AI · WEB · SYSTEMS</div>
+        </div>
+
+        <!-- Scroll-Synced Narrative Beats -->
+        <div class="scene-beats container">
+          <article class="scene-beat" data-beat="0">
+            <span class="mono-label beat-eyebrow">ACT I · ENGINEERING MINDSET</span>
+            <h2 class="scene-headline">
+              IDEAS TURN INTO<br /><span class="text-gradient">SYSTEMS.</span>
+            </h2>
+          </article>
+
+          <article class="scene-beat" data-beat="1">
+            <span class="mono-label beat-eyebrow">BUILDER · CS UNDERGRAD</span>
+            <h2 class="scene-headline">UTSAV JHA</h2>
+            <p class="scene-sub">Full-stack web development, Python, C++ &amp; Machine Learning.</p>
+          </article>
+
+          <article class="scene-beat" data-beat="2">
+            <span class="mono-label beat-eyebrow gold-label">ACADEMIC FOUNDATION</span>
+            <h2 class="scene-headline scene-headline-gold">4.0 / 4.0 GPA</h2>
+            <p class="scene-sub">
+              Grade 10 Board Examinations · Discipline &amp; consistency carried straight into engineering.
+            </p>
+          </article>
+
+          <article class="scene-beat" data-beat="3">
+            <span class="mono-label beat-eyebrow">ENTER THE LAB</span>
+            <h2 class="scene-headline">
+              LEARNING, SHIPPING<br />&amp; <span class="text-gradient">WHAT'S NEXT.</span>
+            </h2>
+          </article>
+        </div>
+
+        <!-- Scene Local Scrub Progress -->
+        <div class="scene-scrub-bar" aria-hidden="true">
+          <div class="scene-scrub-fill"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         03. ANIMATED STATS STRIP — Verified Milestones Only
+         ================================================================= -->
+    <section class="stats-strip" id="stats" aria-label="Verified achievements summary">
+      <div class="hairline-top" aria-hidden="true"></div>
+      <div class="container stats-grid">
+        <div class="stat-item reveal-up">
+          <div class="stat-number">
+            <span class="counter" data-target="4.0" data-decimals="1">4.0</span><span class="stat-suffix">/4.0</span>
+          </div>
+          <div class="stat-label">Grade 10 GPA</div>
+          <div class="stat-meta mono-label">Nepal Board Exams</div>
+        </div>
+
+        <div class="stat-item reveal-up">
+          <div class="stat-number">
+            <span class="counter" data-target="1" data-decimals="0">1</span>
+          </div>
+          <div class="stat-label">Young Scientist Award</div>
+          <div class="stat-meta mono-label">Nepal</div>
+        </div>
+
+        <div class="stat-item reveal-up">
+          <div class="stat-number">
+            <span class="counter" data-target="1" data-decimals="0">1</span>
+          </div>
+          <div class="stat-label">ICCR Scholarship</div>
+          <div class="stat-meta mono-label">DTU, India</div>
+        </div>
+
+        <div class="stat-item reveal-up">
+          <div class="stat-number">
+            <span class="counter" data-target="2" data-decimals="0">2</span><span class="stat-suffix">+</span>
+          </div>
+          <div class="stat-label">Public Projects &amp; Repos</div>
+          <div class="stat-meta mono-label">Web &amp; Data Science</div>
+        </div>
+
+        <div class="stat-item reveal-up">
+          <div class="stat-number">
+            <span class="counter" data-target="3" data-decimals="0">3</span><span class="stat-suffix">+</span>
+          </div>
+          <div class="stat-label">Areas of Exploration</div>
+          <div class="stat-meta mono-label">AI · Dev · Sustainability</div>
+        </div>
+      </div>
+
+      <!-- Subtle Infinite Ticker -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>PYTHON</span><span class="ticker-sep">✦</span>
+          <span>C++</span><span class="ticker-sep">✦</span>
+          <span>MACHINE LEARNING</span><span class="ticker-sep">✦</span>
+          <span>FULL-STACK WEB</span><span class="ticker-sep">✦</span>
+          <span>NEURAL AI · DTU</span><span class="ticker-sep">✦</span>
+          <span>ICCR SCHOLAR</span><span class="ticker-sep">✦</span>
+          <span>SUSTAINABILITY</span><span class="ticker-sep">✦</span>
+          <span>OPEN TO COLLABORATE</span><span class="ticker-sep">✦</span>
+          <span>PYTHON</span><span class="ticker-sep">✦</span>
+          <span>C++</span><span class="ticker-sep">✦</span>
+          <span>MACHINE LEARNING</span><span class="ticker-sep">✦</span>
+          <span>FULL-STACK WEB</span><span class="ticker-sep">✦</span>
+          <span>NEURAL AI · DTU</span><span class="ticker-sep">✦</span>
+          <span>ICCR SCHOLAR</span><span class="ticker-sep">✦</span>
+          <span>SUSTAINABILITY</span><span class="ticker-sep">✦</span>
+          <span>OPEN TO COLLABORATE</span><span class="ticker-sep">✦</span>
+        </div>
+      </div>
+      <div class="hairline-bottom" aria-hidden="true"></div>
+    </section>
+
+    <!-- =================================================================
+         04. MISSION SECTION — Kinetic Word-by-Word Scroll Reveal
+         ================================================================= -->
+    <section class="mission section-pad" id="mission" aria-labelledby="mission-heading">
+      <div class="container mission-container">
+        <div class="section-eyebrow reveal-up">
+          <span class="mono-label">01 / THE MISSION</span>
+        </div>
+
+        <h2 class="mission-statement kinetic-words" id="mission-heading">
+          Not just learning what's possible in AI and code — actually building it.
+        </h2>
+
+        <p class="mission-copy reveal-up">
+          This isn't a conventional student resume disguised as a website. Every interaction,
+          animation, and line of code here is living proof of the skills I'm developing in web
+          engineering and artificial intelligence — a place where companies, collaborators, and
+          curious minds can see where I started, what I'm building today, and where I'm headed next.
+        </p>
+
+        <blockquote class="mission-quote reveal-up">
+          <span class="quote-bar" aria-hidden="true"></span>
+          "I am not here to show a finished story. I am here to document the process of building one."
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         05. THREE PILLARS SECTION — Interactive Spotlight Glass Cards
+         ================================================================= -->
+    <section class="pillars section-pad" id="pillars" aria-labelledby="pillars-heading">
+      <div class="ambient-glow glow-violet pillars-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="mono-label">02 / CORE PILLARS</span>
+          <h2 class="section-title" id="pillars-heading">
+            Three worlds I <span class="text-gradient">explore every day.</span>
+          </h2>
+        </div>
+
+        <div class="pillars-grid">
+          <!-- Pillar 01 -->
+          <article class="glass-card pillar-card tilt-card spotlight-card reveal-up" data-cursor="EXPLORE">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="pillar-top">
+              <span class="mono-label pillar-idx">01</span>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+                  <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="1.6"/>
+                  <circle cx="10" cy="14" r="3" fill="#367BFF"/>
+                  <circle cx="38" cy="14" r="3" fill="#8B5CF6"/>
+                  <circle cx="10" cy="34" r="3" fill="#8B5CF6"/>
+                  <circle cx="38" cy="34" r="3" fill="#367BFF"/>
+                  <path d="M12.5 16l6.8 4.8M35.5 16l-6.8 4.8M12.5 32l6.8-4.8M35.5 32l-6.8-4.8" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.3"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="pillar-title">Artificial Intelligence &amp; Technology</h3>
+            <p class="pillar-text">
+              Exploring AI, Machine Learning, Python, C++, and emerging technologies alongside
+              fellow builders at Neural AI, DTU. Sharing experiments, data analysis, and the
+              process of solving problems through code.
+            </p>
+            <div class="pillar-tags">
+              <span>AI</span><span>ML</span><span>Data Science</span>
+            </div>
+          </article>
+
+          <!-- Pillar 02 -->
+          <article class="glass-card pillar-card tilt-card spotlight-card reveal-up" data-cursor="EXPLORE">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="pillar-top">
+              <span class="mono-label pillar-idx">02</span>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+                  <rect x="6" y="10" width="36" height="28" rx="5" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M6 18h36" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.4"/>
+                  <circle cx="12" cy="14" r="1.4" fill="#367BFF"/>
+                  <circle cx="17" cy="14" r="1.4" fill="#8B5CF6"/>
+                  <path d="M18 25l-4 4 4 4M30 25l4 4-4 4M26 24l-4 10" stroke="#367BFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="pillar-title">Software Development &amp; Projects</h3>
+            <p class="pillar-text">
+              Building practical websites, backend systems, and software applications. Turning
+              concepts into interactive products while continuously sharpening full-stack and
+              problem-solving fundamentals.
+            </p>
+            <div class="pillar-tags">
+              <span>Web Dev</span><span>Node.js</span><span>Express</span>
+            </div>
+          </article>
+
+          <!-- Pillar 03 -->
+          <article class="glass-card pillar-card tilt-card spotlight-card reveal-up" data-cursor="EXPLORE">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="pillar-top">
+              <span class="mono-label pillar-idx">03</span>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+                  <circle cx="24" cy="24" r="15" stroke="currentColor" stroke-width="1.6"/>
+                  <ellipse cx="24" cy="24" rx="7" ry="15" stroke="#8B5CF6" stroke-opacity="0.7" stroke-width="1.3"/>
+                  <path d="M9 24h30" stroke="#367BFF" stroke-opacity="0.7" stroke-width="1.3"/>
+                  <circle cx="24" cy="9" r="2.6" fill="#E5B95C"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="pillar-title">Leadership, Academics &amp; Social Impact</h3>
+            <p class="pillar-text">
+              From a 4.0/4.0 Grade 10 GPA in Nepal to earning an ICCR Scholarship at DTU.
+              Committed to pairing technical curiosity with community health, sustainability,
+              and thoughtful leadership.
+            </p>
+            <div class="pillar-tags">
+              <span>ICCR Scholar</span><span>Sustainability</span><span>Leadership</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         06. STORY SECTION — 5-Chapter Interactive Journey Timeline
+         ================================================================= -->
+    <section class="journey section-pad" id="journey" aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="mono-label">03 / MY JOURNEY</span>
+          <h2 class="section-title" id="journey-heading">
+            Five chapters from <span class="text-gradient">Nepal to DTU.</span>
+          </h2>
+        </div>
+
+        <!-- Quick Chapter Jump Pills -->
+        <div class="chapter-pills reveal-up" role="navigation" aria-label="Jump to journey chapter">
+          <button type="button" class="chapter-pill is-active" data-chapter-jump="ch-1">01 Foundation</button>
+          <button type="button" class="chapter-pill" data-chapter-jump="ch-2">02 New Beginning</button>
+          <button type="button" class="chapter-pill" data-chapter-jump="ch-3">03 Technology</button>
+          <button type="button" class="chapter-pill" data-chapter-jump="ch-4">04 Leadership</button>
+          <button type="button" class="chapter-pill" data-chapter-jump="ch-5">05 What's Next</button>
+        </div>
+
+        <div class="timeline-wrapper">
+          <!-- Glowing Scroll-Driven Energy Spine -->
+          <div class="timeline-spine" aria-hidden="true">
+            <div class="spine-bg"></div>
+            <div class="spine-fill" id="spineFill"></div>
+          </div>
+
+          <div class="timeline-list">
+            <!-- Chapter 01 -->
+            <article class="timeline-item reveal-up" id="ch-1" data-chapter="1">
+              <div class="timeline-node" aria-hidden="true"><span>01</span></div>
+              <div class="timeline-content glass-card spotlight-card">
+                <div class="card-spotlight" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="mono-label text-blue">CHAPTER 01 · NEPAL</span>
+                  <span class="mono-label coord-tag">27.7172° N</span>
+                </div>
+                <h3>The Foundation</h3>
+                <p>
+                  Education, science, and community became the cornerstones of my journey in Nepal —
+                  teaching me discipline, curiosity, and the value of contributing beyond the classroom.
+                </p>
+                <ul class="milestone-list">
+                  <li><strong>4.0/4.0 GPA</strong> — Grade 10 board examinations</li>
+                  <li>Top position in Grade 10 board examinations &amp; academic recognition</li>
+                  <li><strong>Young Scientist Award</strong> recipient in Nepal</li>
+                  <li>President, <strong>Nepal Youth Red Cross Club</strong></li>
+                  <li><strong>Eco Club</strong> member &amp; Save Water initiative</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Chapter 02 -->
+            <article class="timeline-item reveal-up" id="ch-2" data-chapter="2">
+              <div class="timeline-node" aria-hidden="true"><span>02</span></div>
+              <div class="timeline-content glass-card spotlight-card">
+                <div class="card-spotlight" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="mono-label text-blue">CHAPTER 02 · NEPAL → INDIA</span>
+                  <span class="mono-label coord-tag">28.7501° N</span>
+                </div>
+                <h3>A New Beginning</h3>
+                <p>
+                  Earning the ICCR Scholarship opened an entirely new chapter — stepping outside
+                  familiar boundaries, meeting people from diverse backgrounds, and challenging
+                  myself both academically and personally.
+                </p>
+                <ul class="milestone-list">
+                  <li>Awarded the <strong>ICCR Scholarship</strong> to study in India</li>
+                  <li>Joined <strong>Delhi Technological University (DTU)</strong></li>
+                  <li>Pursuing <strong>B.Tech in Computer Science &amp; Engineering</strong></li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Chapter 03 -->
+            <article class="timeline-item reveal-up" id="ch-3" data-chapter="3">
+              <div class="timeline-node" aria-hidden="true"><span>03</span></div>
+              <div class="timeline-content glass-card spotlight-card">
+                <div class="card-spotlight" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="mono-label text-blue">CHAPTER 03 · DTU, DELHI</span>
+                  <span class="mono-label coord-tag">LAB · CODE</span>
+                </div>
+                <h3>Discovering Technology</h3>
+                <p>
+                  At DTU, curiosity turned into building — diving into programming fundamentals,
+                  data science libraries, machine learning concepts, and full-stack web engineering.
+                </p>
+                <ul class="milestone-list">
+                  <li>Exploring <strong>Python</strong> &amp; <strong>C++</strong> problem solving</li>
+                  <li>Joined <strong>Neural AI</strong>, DTU's AI/ML society</li>
+                  <li>Started building software, web &amp; data-analysis projects</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Chapter 04 -->
+            <article class="timeline-item reveal-up" id="ch-4" data-chapter="4">
+              <div class="timeline-node" aria-hidden="true"><span>04</span></div>
+              <div class="timeline-content glass-card spotlight-card">
+                <div class="card-spotlight" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="mono-label text-blue">CHAPTER 04 · DTU CAMPUS</span>
+                  <span class="mono-label coord-tag">IMPACT</span>
+                </div>
+                <h3>Leadership &amp; Responsibility</h3>
+                <p>
+                  Moving countries didn't change my commitment to community and the environment.
+                  Growth means showing up for the people and spaces around you.
+                </p>
+                <ul class="milestone-list">
+                  <li><strong>Sustainable &amp; Environment Secretary</strong>, DTU hostel community</li>
+                  <li>Active focus on sustainability, teamwork &amp; community initiatives</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Chapter 05 -->
+            <article class="timeline-item reveal-up" id="ch-5" data-chapter="5">
+              <div class="timeline-node timeline-node-glow" aria-hidden="true"><span>05</span></div>
+              <div class="timeline-content glass-card spotlight-card">
+                <div class="card-spotlight" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="mono-label text-violet">CHAPTER 05 · IN PROGRESS</span>
+                  <span class="mono-label coord-tag">∞</span>
+                </div>
+                <h3>What's Next?</h3>
+                <p>
+                  Somewhere between learning and building — excited to deepen my engineering craft,
+                  collaborate on hard problems, and create technology that leaves a positive mark.
+                </p>
+                <ul class="milestone-list">
+                  <li>Exploring practical <strong>AI &amp; Machine Learning</strong> systems</li>
+                  <li>Shipping useful <strong>full-stack software projects</strong></li>
+                  <li>Strengthening algorithms &amp; problem-solving foundations</li>
+                  <li>Bridging <strong>AI, technology &amp; sustainability</strong></li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         07. ACADEMIC ACHIEVEMENTS — Interactive Cards + Certificate Modal
+         ================================================================= -->
+    <section class="achievements section-pad" id="achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="mono-label">04 / RECOGNITION</span>
+          <h2 class="section-title" id="achievements-heading">
+            Milestones that <span class="text-gradient">shaped the climb.</span>
+          </h2>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- Achievement 1 -->
+          <article class="glass-card achievement-card tilt-card spotlight-card reveal-up">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="emblem emblem-gold" aria-hidden="true">
+              <div class="emblem-ring"></div>
+              <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
+                <circle cx="20" cy="17" r="9" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M15 24.5L12.5 35l7.5-4 7.5 4L25 24.5" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M20 12.5l1.4 2.8 3.1.5-2.2 2.1.5 3-2.8-1.4-2.8 1.4.5-3-2.2-2.1 3.1-.5L20 12.5z" fill="currentColor"/>
+              </svg>
+            </div>
+            <span class="mono-label gold-label">GRADE 10 BOARD EXAMS · NEPAL</span>
+            <h3>4.0 / 4.0 GPA</h3>
+            <p>
+              Secured a perfect 4.0/4.0 GPA in Nepal's Grade 10 board examinations, achieving the
+              top position and formal recognition for academic excellence.
+            </p>
+            <button
+              type="button"
+              class="card-link js-open-cert"
+              data-cert-title="Academic Excellence — 4.0/4.0 GPA (Grade 10)"
+              data-cert-note="Grade 10 board examination result in Nepal. Drop your scanned certificate into ./assets/images/cert-gpa-placeholder.webp and update SITE_CONFIG.certificates.gpa to display it here."
+              data-cert-key="gpa"
+              data-cursor="OPEN"
+            >
+              <span>View Certificate Slot</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+
+          <!-- Achievement 2 -->
+          <article class="glass-card achievement-card tilt-card spotlight-card reveal-up">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="emblem emblem-blue" aria-hidden="true">
+              <div class="emblem-ring"></div>
+              <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
+                <path d="M20 6l4.2 8.5L33.5 16l-6.7 6.5 1.6 9.3L20 27.4l-8.4 4.4 1.6-9.3L6.5 16l9.3-1.5L20 6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="mono-label text-blue">SCIENCE &amp; INNOVATION · NEPAL</span>
+            <h3>Young Scientist Award</h3>
+            <p>
+              Recognized with the Young Scientist Award in Nepal — an early milestone that sparked
+              deeper curiosity toward science, experimentation, and technology-driven innovation.
+            </p>
+            <button
+              type="button"
+              class="card-link js-open-cert"
+              data-cert-title="Young Scientist Award — Nepal"
+              data-cert-note="Drop your recognition certificate or photo into ./assets/images/cert-ysa-placeholder.webp and update SITE_CONFIG.certificates.ysa to display it here."
+              data-cert-key="ysa"
+              data-cursor="OPEN"
+            >
+              <span>View Certificate Slot</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+
+          <!-- Achievement 3 -->
+          <article class="glass-card achievement-card tilt-card spotlight-card reveal-up">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="emblem emblem-violet" aria-hidden="true">
+              <div class="emblem-ring"></div>
+              <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
+                <path d="M5 16l15-7 15 7-15 7-15-7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M11 19v8c0 2.5 4 5 9 5s9-2.5 9-5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M35 16v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="mono-label text-violet">INTERNATIONAL SCHOLARSHIP · INDIA</span>
+            <h3>ICCR Scholarship</h3>
+            <p>
+              Awarded the Indian Council for Cultural Relations scholarship to pursue B.Tech in
+              Computer Science and Engineering at Delhi Technological University (DTU), India.
+            </p>
+            <button
+              type="button"
+              class="card-link js-open-cert"
+              data-cert-title="ICCR Scholarship — DTU, India"
+              data-cert-note="Drop your scholarship confirmation document into ./assets/images/cert-iccr-placeholder.webp and update SITE_CONFIG.certificates.iccr to display it here."
+              data-cert-key="iccr"
+              data-cursor="OPEN"
+            >
+              <span>View Certificate Slot</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         08. CINEMATIC SCENE 02 — THE BUILDER (Scroll-Scrub + Procedural Fallback)
+         ================================================================= -->
+    <section
+      class="scene-track"
+      id="scene-builder"
+      data-scene="builder"
+      aria-label="Scene 02: The Builder — Code, AI & Curiosity"
+    >
+      <div class="scene-sticky">
+        <video
+          class="scene-video"
+          data-scene-video="builder"
+          muted
+          playsinline
+          preload="metadata"
+          aria-hidden="true"
+        ></video>
+        <canvas class="scene-canvas" id="canvas-scene-builder" aria-hidden="true"></canvas>
+        <div class="scene-vignette" aria-hidden="true"></div>
+
+        <div class="scene-hud">
+          <div class="scene-badge mono-label">
+            <span class="pulse-dot-sm"></span>
+            <span>SCENE 02 / 03 — THE BUILDER</span>
+          </div>
+          <div class="scene-coords mono-label">28.7501° N · 77.1177° E · DTU, DELHI</div>
+        </div>
+
+        <div class="scene-beats container">
+          <article class="scene-beat" data-beat="0">
+            <span class="mono-label beat-eyebrow">ACT II · DELHI TECHNOLOGICAL UNIVERSITY</span>
+            <h2 class="scene-headline">
+              FROM NEPAL<br />TO <span class="text-gradient">DTU, INDIA.</span>
+            </h2>
+          </article>
+
+          <article class="scene-beat" data-beat="1">
+            <span class="mono-label beat-eyebrow">NEURAL AI · CODE · WEB</span>
+            <h2 class="scene-headline">
+              LEARNING BY <span class="text-gradient">BUILDING.</span>
+            </h2>
+            <p class="scene-sub">
+              Every project is an experiment — turning theory into interactive tools &amp; real code.
+            </p>
+          </article>
+
+          <article class="scene-beat" data-beat="2">
+            <span class="mono-label beat-eyebrow">EXPLORE THE TOOLKIT</span>
+            <h2 class="scene-headline">
+              SKILLS &amp; <span class="text-gradient">PROJECTS.</span>
+            </h2>
+          </article>
+        </div>
+
+        <div class="scene-scrub-bar" aria-hidden="true">
+          <div class="scene-scrub-fill"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         09. TECHNOLOGY & SKILLS — 3D Rotating Cartoon Utsav on Mac → Zoom Into OS
+         ================================================================= -->
+    <section class="skills section-pad" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header skills-header reveal-up">
+          <div>
+            <span class="mono-label">05 / TECHNOLOGY &amp; SKILLS</span>
+            <h2 class="section-title" id="skills-heading">
+              Tools I'm <span class="text-gradient">exploring &amp; building with.</span>
+            </h2>
+          </div>
+          <p class="section-note">
+            Watch the 3D showcase spin once into my screen — or click it anytime to jump straight
+            inside and explore the four skill workspaces (no fake percentages).
+          </p>
+        </div>
+
+        <!-- Unified 3D Mac Stage: Phase 1 (3D Rotating Original Portrait) -> Phase 2 (Zoom Into Mac OS) -->
+        <div class="skills-stage-shell reveal-up" id="skillsStageShell" data-phase="intro">
+          <!-- PHASE 1: 3D Rotating Original Portrait -->
+          <div class="cartoon-mac-stage" id="cartoonMacStage">
+            <div class="mac-orbit-ring ring-a" aria-hidden="true"></div>
+            <div class="mac-orbit-ring ring-b" aria-hidden="true"></div>
+
+            <button
+              type="button"
+              class="cartoon-mac-card"
+              id="cartoonMacCard"
+              data-cursor="OPEN MAC"
+              aria-label="Click to zoom into Utsav's Mac screen and explore skills"
+            >
+              <div class="cartoon-face cartoon-front">
+                <img
+                  src="./assets/images/avatar-utsav-builder.jpg"
+                  alt="3D stylized avatar of Utsav Jha wearing silver-and-white headphones, a navy BUILD T-shirt, and a silver wristwatch"
+                  class="cartoon-mac-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="cartoon-screen-hotspot" aria-hidden="true">
+                  <span class="hotspot-ping"></span>
+                  <span class="mono-label hotspot-tag">CLICK TO OPEN SKILLS →</span>
+                </div>
+              </div>
+
+              <div class="cartoon-face cartoon-back" aria-hidden="true">
+                <div class="back-card-inner">
+                  <span class="brand-mark brand-mark-lg">UJ</span>
+                  <span class="mono-label text-blue">LOADING TOOLKIT</span>
+                  <strong>AI · ML · WEB</strong>
+                  <p>Python · C++ · Node · Express · NumPy · Pandas</p>
+                </div>
+              </div>
+            </button>
+
+            <div class="cartoon-controls">
+              <span class="mono-label cartoon-status" id="cartoonStatus">
+                <span class="pulse-dot-sm"></span> 360° PREVIEW · TAP ANYTIME TO OPEN
+              </span>
+              <button
+                type="button"
+                class="btn btn-sm btn-primary"
+                id="btnZoomIntoMac"
+                data-cursor="ZOOM IN"
+              >
+                <span>Open Mac Screen</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- PHASE 2: Interactive Mac Screen Showing All 4 Categories & Skills -->
+          <div class="laptop-rig" id="skillsLaptop">
+            <div class="laptop-glow" aria-hidden="true"></div>
+
+            <!-- Aluminum Lid / Display -->
+            <div class="laptop-lid">
+              <div class="laptop-cam" aria-hidden="true">
+                <span class="cam-lens"></span>
+                <span class="cam-led"></span>
+              </div>
+
+              <div class="laptop-screen" id="laptopScreen" data-view="home">
+                <!-- Mini macOS Window Chrome -->
+                <div class="os-bar">
+                  <div class="os-dots" aria-hidden="true">
+                    <span class="dot r"></span>
+                    <span class="dot y"></span>
+                    <span class="dot g"></span>
+                  </div>
+                  <div class="os-path mono-label" id="osPath">~/utsav-mac/skills</div>
+                  <div class="os-bar-actions">
+                    <button
+                      type="button"
+                      class="os-back-btn mono-label"
+                      id="osBackBtn"
+                      aria-label="Back to all four categories"
+                    >
+                      ← Categories
+                    </button>
+                    <button
+                      type="button"
+                      class="os-replay-btn mono-label"
+                      id="btnReplayMac"
+                      aria-label="Replay 3D rotation intro"
+                    >
+                      ↺ 3D Spin
+                    </button>
+                  </div>
+                </div>
+
+                <!-- View Container with Smooth State Transition -->
+                <div class="os-viewport">
+                  <!-- VIEW 1: 4 Category Launcher Tiles -->
+                  <div class="os-view os-launcher is-active" id="osLauncher" role="region" aria-label="Skill categories">
+                    <div class="os-launcher-head">
+                      <span class="mono-label text-blue">MAC WORKSPACE · 4 CATEGORIES</span>
+                      <p>Click any tile on the screen to open the skills inside.</p>
+                    </div>
+
+                    <div class="os-cat-grid" role="tablist" aria-label="Open skill category">
+                      <button type="button" class="os-cat-tile" data-open-cat="all" role="tab" aria-selected="false">
+                        <div class="tile-top">
+                          <span class="tile-icon tile-icon-all" aria-hidden="true">✦</span>
+                          <span class="tile-count mono-label">12</span>
+                        </div>
+                        <strong class="tile-title">All</strong>
+                        <span class="tile-preview">Full toolkit overview</span>
+                        <span class="tile-arrow mono-label">OPEN →</span>
+                      </button>
+
+                      <button type="button" class="os-cat-tile" data-open-cat="programming" role="tab" aria-selected="false">
+                        <div class="tile-top">
+                          <span class="tile-icon tile-icon-prog" aria-hidden="true">&lt;/&gt;</span>
+                          <span class="tile-count mono-label">02</span>
+                        </div>
+                        <strong class="tile-title">Programming</strong>
+                        <span class="tile-preview">Python · C++</span>
+                        <span class="tile-arrow mono-label">OPEN →</span>
+                      </button>
+
+                      <button type="button" class="os-cat-tile" data-open-cat="ai" role="tab" aria-selected="false">
+                        <div class="tile-top">
+                          <span class="tile-icon tile-icon-ai" aria-hidden="true">◈</span>
+                          <span class="tile-count mono-label">04</span>
+                        </div>
+                        <strong class="tile-title">AI &amp; Data Science</strong>
+                        <span class="tile-preview">ML · NumPy · Pandas · Sklearn</span>
+                        <span class="tile-arrow mono-label">OPEN →</span>
+                      </button>
+
+                      <button type="button" class="os-cat-tile" data-open-cat="dev" role="tab" aria-selected="false">
+                        <div class="tile-top">
+                          <span class="tile-icon tile-icon-dev" aria-hidden="true">◫</span>
+                          <span class="tile-count mono-label">06</span>
+                        </div>
+                        <strong class="tile-title">Web &amp; Tools</strong>
+                        <span class="tile-preview">HTML · CSS · JS · Node · Express</span>
+                        <span class="tile-arrow mono-label">OPEN →</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- VIEW 2: Open Category Skills Grid -->
+                  <div class="os-view os-drawer" id="osDrawer" aria-hidden="true">
+                    <div class="os-tabs" role="tablist" aria-label="Switch skill category">
+                      <button type="button" class="os-tab" data-open-cat="all" role="tab">All</button>
+                      <button type="button" class="os-tab" data-open-cat="programming" role="tab">Programming</button>
+                      <button type="button" class="os-tab" data-open-cat="ai" role="tab">AI &amp; Data</button>
+                      <button type="button" class="os-tab" data-open-cat="dev" role="tab">Web &amp; Tools</button>
+                    </div>
+
+                    <div class="os-skills-grid" id="osSkillsGrid" aria-live="polite">
+                      <!-- Populated dynamically with smooth stagger animation -->
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Mini Terminal Status Bar Inside Mac -->
+                <div class="os-terminal" id="osTerminal" aria-live="polite">
+                  <span class="term-prompt mono-label">&gt;</span>
+                  <p class="term-text" id="osTermText">
+                    Ready. Click any category tile above to explore my stack.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Realistic Perspective Base Deck -->
+            <div class="laptop-hinge" aria-hidden="true"></div>
+            <div class="laptop-base" aria-hidden="true">
+              <div class="laptop-notch"></div>
+              <div class="laptop-kb-glow"></div>
+            </div>
+            <div class="laptop-shadow" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <!-- Community Strip -->
+        <div class="community-strip reveal-up">
+          <div class="community-badge">
+            <span class="pulse-dot-sm" aria-hidden="true"></span>
+            <span class="mono-label">NEURAL AI · DTU</span>
+          </div>
+          <p>
+            Member of DTU's AI/ML society — learning, experimenting, and collaborating alongside
+            fellow technology enthusiasts.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         10. FEATURED PROJECTS — Verified GitHub Repositories + TTS Note
+         ================================================================= -->
+    <section class="projects section-pad" id="projects" aria-labelledby="projects-heading">
+      <div class="ambient-glow glow-blue projects-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="mono-label">06 / FEATURED WORK</span>
+          <h2 class="section-title" id="projects-heading">
+            Projects built <span class="text-gradient">while learning in public.</span>
+          </h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01: Bakeora (Verified Public GitHub Repo) -->
+          <article class="glass-card project-card tilt-card spotlight-card reveal-up" data-cursor="INSPECT">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="project-visual visual-bakeora" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-bar">
+                  <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                  <span class="mock-url mono-label">bakeora · localhost:3000</span>
+                </div>
+                <div class="mock-body bakeora-mock">
+                  <div class="mock-hero-pill mono-label">MVC · EXPRESS 5 · MONGOOSE</div>
+                  <div class="mock-routes">
+                    <span>/home</span>
+                    <span>/cart</span>
+                    <span>/account</span>
+                    <span>/admin/dashboard</span>
+                  </div>
+                  <div class="mock-grid-bars">
+                    <div></div><div></div><div></div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-index mono-label">01</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-status mono-label">
+                <span class="status-dot status-live"></span> VERIFIED GITHUB REPO
+              </div>
+              <h3>Bakeora</h3>
+              <p>
+                A full-stack bakery store web application architected with modular MVC routes,
+                customer flows (signup, login, storefront, cart, account), and an admin dashboard
+                for product management.
+              </p>
+              <div class="project-tags">
+                <span>EJS</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Node.js</span>
+                <span>Express 5</span>
+                <span>MongoDB</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/Utsav-Jha07/bakeora"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-primary"
+                >
+                  <span>GitHub Repo</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-glass js-open-project"
+                  data-project="bakeora"
+                >
+                  Architecture Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Neural AI Coffee Analysis (Verified Public GitHub Repo) -->
+          <article class="glass-card project-card tilt-card spotlight-card reveal-up" data-cursor="INSPECT">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="project-visual visual-coffee" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-bar">
+                  <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                  <span class="mock-url mono-label">Coffee_Shop.py · Python</span>
+                </div>
+                <div class="mock-body coffee-mock">
+                  <svg viewBox="0 0 280 96" class="mock-chart" fill="none">
+                    <path d="M8 78 L42 64 L78 70 L114 42 L152 50 L190 22 L228 32 L272 12" stroke="#367BFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M8 78 L42 64 L78 70 L114 42 L152 50 L190 22 L228 32 L272 12 L272 90 L8 90 Z" fill="url(#chartGrad)" opacity="0.35"/>
+                    <circle cx="114" cy="42" r="4" fill="#8B5CF6"/>
+                    <circle cx="190" cy="22" r="4" fill="#E8EDF7"/>
+                    <defs>
+                      <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#367BFF"/>
+                        <stop offset="100%" stop-color="#080B14" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                  <div class="mock-stats-row mono-label">
+                    <span>mean · median</span>
+                    <span>std · p90</span>
+                    <span>3D surface</span>
+                  </div>
+                </div>
+              </div>
+              <span class="project-index mono-label">02</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-status mono-label">
+                <span class="status-dot status-live"></span> VERIFIED GITHUB REPO
+              </div>
+              <h3>Neural AI — Coffee Analysis</h3>
+              <p>
+                My hands-on entry into Python's data science ecosystem — cleaning coffee-shop
+                sales datasets, computing summary statistics (mean, median, std, percentiles),
+                and exploring 3D surface plotting.
+              </p>
+              <div class="project-tags">
+                <span>Python</span>
+                <span>NumPy</span>
+                <span>Pandas</span>
+                <span>Matplotlib</span>
+                <span>Seaborn</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/Utsav-Jha07/Neural_AI_Coffee_Analysis"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-primary"
+                >
+                  <span>GitHub Repo</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-glass js-open-project"
+                  data-project="coffee"
+                >
+                  Repo Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: Text To Speech (Honest Status — Not Yet Publicly Listed) -->
+          <article class="glass-card project-card tilt-card spotlight-card reveal-up" data-cursor="INSPECT">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="project-visual visual-tts" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-bar">
+                  <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                  <span class="mock-url mono-label">text-to-speech · audio lab</span>
+                </div>
+                <div class="mock-body tts-mock">
+                  <div class="waveform" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mono-label tts-caption">SYNTHESIS EXPLORATION</div>
+                </div>
+              </div>
+              <span class="project-index mono-label">03</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-status mono-label">
+                <span class="status-dot status-pending"></span> PUBLIC REPO UPDATING SOON
+              </div>
+              <h3>Text To Speech</h3>
+              <p>
+                A software project exploring text-to-speech functionality. Currently not listed
+                as a public GitHub repository — link and full stack details will update here once
+                published.
+              </p>
+              <div class="project-tags">
+                <span>Text-to-Speech</span>
+                <span>Software Exploration</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/Utsav-Jha07"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-glass"
+                >
+                  <span>Visit GitHub Profile</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-glass js-open-project"
+                  data-project="tts"
+                >
+                  About Project
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tasteful "More projects coming soon" element (not a fake numbered card) -->
+        <div class="more-projects-bar reveal-up">
+          <div class="more-projects-left">
+            <span class="pulse-dot-sm" aria-hidden="true"></span>
+            <div>
+              <strong>More projects coming soon</strong>
+              <p>I'm continuously building AI/ML experiments and full-stack apps at DTU.</p>
+            </div>
+          </div>
+          <a
+            href="https://github.com/Utsav-Jha07"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-sm btn-glass"
+            data-cursor="GITHUB ↗"
+          >
+            Follow on GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         11. CINEMATIC SCENE 03 — THE HORIZON (Scroll-Scrub + Procedural Fallback)
+         ================================================================= -->
+    <section
+      class="scene-track"
+      id="scene-horizon"
+      data-scene="horizon"
+      aria-label="Scene 03: The Horizon — Impact, Community & What's Next"
+    >
+      <div class="scene-sticky">
+        <video
+          class="scene-video"
+          data-scene-video="horizon"
+          muted
+          playsinline
+          preload="metadata"
+          aria-hidden="true"
+        ></video>
+        <canvas class="scene-canvas" id="canvas-scene-horizon" aria-hidden="true"></canvas>
+        <div class="scene-vignette" aria-hidden="true"></div>
+
+        <div class="scene-hud">
+          <div class="scene-badge mono-label">
+            <span class="pulse-dot-sm"></span>
+            <span>SCENE 03 / 03 — THE HORIZON</span>
+          </div>
+          <div class="scene-coords mono-label">LOOKING AHEAD · ∞</div>
+        </div>
+
+        <div class="scene-beats container">
+          <article class="scene-beat" data-beat="0">
+            <span class="mono-label beat-eyebrow">ACT III · PURPOSE</span>
+            <h2 class="scene-headline">
+              TECHNOLOGY WITH <span class="text-gradient">PURPOSE.</span>
+            </h2>
+          </article>
+
+          <article class="scene-beat" data-beat="1">
+            <span class="mono-label beat-eyebrow">HUMAN IMPACT</span>
+            <h2 class="scene-headline">
+              SUSTAINABILITY · LEADERSHIP ·<br /><span class="text-gradient">COMMUNITY.</span>
+            </h2>
+          </article>
+
+          <article class="scene-beat" data-beat="2">
+            <span class="mono-label beat-eyebrow">THE OPEN SKY</span>
+            <h2 class="scene-headline">
+              THE NEXT CHAPTER<br />IS <span class="text-gradient">BEING WRITTEN.</span>
+            </h2>
+          </article>
+        </div>
+
+        <div class="scene-scrub-bar" aria-hidden="true">
+          <div class="scene-scrub-fill"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         12. BEYOND CODE — The Human Side (Uses Real Portrait utsavpic.jpeg)
+         ================================================================= -->
+    <section class="beyond section-pad" id="beyond" aria-labelledby="beyond-heading">
+      <div class="container beyond-grid">
+        <!-- Real Portrait Column -->
+        <div class="beyond-portrait-wrap reveal-up">
+          <div class="portrait-frame glass-card">
+            <img
+              src="./assets/images/avatar-utsav-beyond.jpg"
+              alt="3D stylized avatar of Utsav Jha wearing an olive-green CURIOUS T-shirt, matte-charcoal headphones with gold rings around his neck, and a black smartwatch"
+              loading="lazy"
+              decoding="async"
+              class="portrait-img"
+            />
+            <div class="portrait-overlay" aria-hidden="true"></div>
+            <div class="portrait-caption">
+              <span class="mono-label">UTSAV JHA</span>
+              <span class="mono-label text-blue">NEPAL → DTU</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Story & Human Impact Column -->
+        <div class="beyond-content">
+          <span class="mono-label reveal-up">07 / BEYOND CODE</span>
+          <h2 class="section-title reveal-up" id="beyond-heading">
+            More than a <span class="text-gradient">computer science student.</span>
+          </h2>
+          <p class="beyond-lead reveal-up">
+            Code is how I build — people, sustainability, and curiosity are why. Whether serving
+            communities in Nepal or contributing to campus initiatives at DTU, I want my work to
+            stay grounded in real human impact.
+          </p>
+
+          <div class="beyond-items">
+            <div class="beyond-item glass-card reveal-up">
+              <div class="beyond-icon" aria-hidden="true">✚</div>
+              <div>
+                <h3>Nepal Youth Red Cross Club</h3>
+                <p>
+                  Served as school President — supporting blood donation awareness &amp; camps,
+                  community health, mental well-being, and youth engagement.
+                </p>
+              </div>
+            </div>
+
+            <div class="beyond-item glass-card reveal-up">
+              <div class="beyond-icon" aria-hidden="true">◌</div>
+              <div>
+                <h3>Eco Club &amp; Save Water Initiative</h3>
+                <p>
+                  Contributed to school-level environmental awareness and conservation initiatives
+                  focused on responsible water use.
+                </p>
+              </div>
+            </div>
+
+            <div class="beyond-item glass-card reveal-up">
+              <div class="beyond-icon" aria-hidden="true">◈</div>
+              <div>
+                <h3>Sustainable &amp; Environment Secretary — DTU Hostel</h3>
+                <p>
+                  Continuing sustainability leadership in college, exploring the intersection of
+                  technology, environment, and everyday community impact.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         13. FUTURE DIRECTION & FINAL CONTACT CTA
+         ================================================================= -->
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-heading">
+      <div class="horizon-arc" aria-hidden="true"></div>
+      <div class="container">
+        <!-- Future Direction Lead -->
+        <div class="future-block reveal-up">
+          <span class="mono-label">08 / WHAT LIES AHEAD</span>
+          <h2 class="future-title">
+            THE NEXT CHAPTER<br />IS <span class="text-gradient">BEING WRITTEN.</span>
+          </h2>
+          <p class="future-copy">
+            I want to explore the possibilities of technology, work on challenging problems,
+            collaborate with people who think differently and build products that matter. From
+            academic excellence in Nepal to discovering technology at DTU, every chapter has
+            taught me something new. I am still learning. Still experimenting. Still building.
+            And this is only the beginning.
+          </p>
+        </div>
+
+        <!-- Contact Split Panel -->
+        <div class="contact-grid glass-card reveal-up">
+          <div class="contact-info">
+            <span class="mono-label text-blue">LET'S BUILD</span>
+            <h3 class="contact-headline" id="contact-heading">
+              Have an idea?<br />Let's build something.
+            </h3>
+            <p class="contact-sub">
+              Open to internships, AI/ML and web collaborations, hackathons, research conversations,
+              and connecting with curious builders.
+            </p>
+
+            <!-- Social & Resume Pills (Real Verified Links + Configured via SITE_CONFIG) -->
+            <div class="social-pills">
+              <a
+                href="https://github.com/Utsav-Jha07"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                id="linkGithub"
+                data-cursor="GITHUB"
+              >
+                GitHub ↗
+              </a>
+              <button
+                type="button"
+                class="social-pill"
+                id="btnCopyEmail"
+                data-cursor="COPY"
+              >
+                <span id="emailDisplay">utsavjha0107@gmail.com</span>
+              </button>
+              <a
+                href="https://www.linkedin.com/in/utsav-jha-abab74370/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                id="linkLinkedin"
+                data-cursor="LINKEDIN"
+              >
+                LinkedIn ↗
+              </a>
+              <a
+                href="https://www.instagram.com/utsav_bharadvaja/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                id="linkInstagram"
+                data-cursor="INSTAGRAM"
+              >
+                Instagram ↗
+              </a>
+            </div>
+
+            <div class="contact-resume-wrap">
+              <a
+                href="./assets/Utsav-Jha-Resume.pdf"
+                class="btn btn-glass js-resume-link"
+                download
+                data-cursor="PDF"
+              >
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+                  <path d="M10 3.5v9.5m0 0 3.5-3.5M10 13 6.5 9.5M4 16h12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Download My Resume</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Minimal Glass Contact Form -->
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="topic-row" role="group" aria-label="Conversation topic">
+              <button type="button" class="topic-chip is-active" data-topic="AI / ML Collab">AI / ML</button>
+              <button type="button" class="topic-chip" data-topic="Web Development">Web Dev</button>
+              <button type="button" class="topic-chip" data-topic="Internship / Role">Opportunity</button>
+              <button type="button" class="topic-chip" data-topic="Just Saying Hi">Say Hi</button>
+            </div>
+
+            <div class="form-field">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Your name" required />
+            </div>
+
+            <div class="form-field">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" placeholder="Tell me about your idea, project, or opportunity..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" data-magnetic data-cursor="SEND">
+              <span>Send Signal</span>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+                <path d="M4 10h12m0 0-4.5-4.5M16 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              class="btn btn-glass btn-full view-msg-btn"
+              id="btnViewLatestMessage"
+              data-cursor="INBOX"
+            >
+              <span>View Latest Message</span>
+              <span class="msg-count-badge mono-label" id="msgCountBadge">0</span>
+            </button>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =================================================================
+       14. MINIMAL FOOTER
+       ================================================================= -->
+  <footer class="site-footer">
+    <div class="hairline-top" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-mark">UJ</span>
+        <div>
+          <strong>Utsav Jha</strong>
+          <div class="mono-label footer-meta">
+            <span>Nepal → DTU, India</span>
+            <span aria-hidden="true">·</span>
+            <span id="istClock">IST --:--</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#journey">Journey</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#beyond">Beyond Code</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button type="button" class="btn btn-sm btn-glass" id="backToTop" data-cursor="UP ↑">
+        Back to Orbit ↑
+      </button>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="footerYear">2026</span> Utsav Jha · From Nepal to the world.</span>
+      <span class="mono-label">Built with curiosity &amp; vanilla code</span>
+    </div>
+  </footer>
+
+  <!-- =================================================================
+       MODALS — Project Architecture & Certificate Upload Slots
+       ================================================================= -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel glass-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <span class="mono-label modal-eyebrow" id="modalEyebrow">DETAILS</span>
+      <h3 class="modal-title" id="modalTitle">Title</h3>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- 3-Second Rocket Launch Transition Overlay -->
+  <div class="rocket-transition" id="rocketTransition" aria-hidden="true" role="status" aria-label="Launching into portfolio">
+    <div class="rocket-warp-lines" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span>
+    </div>
+
+    <div class="rocket-stage">
+      <div class="rocket-craft">
+        <svg class="rocket-svg" viewBox="0 0 80 150" width="84" height="158" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="rocketBody" x1="20" y1="10" x2="60" y2="110" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F5F8FF"/>
+              <stop offset="55%" stop-color="#C9D6EE"/>
+              <stop offset="100%" stop-color="#7B8EB8"/>
+            </linearGradient>
+            <linearGradient id="rocketAccent" x1="0" y1="0" x2="80" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#367BFF"/>
+              <stop offset="100%" stop-color="#8B5CF6"/>
+            </linearGradient>
+            <linearGradient id="flameOuter" x1="40" y1="104" x2="40" y2="148" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#8FB7FF"/>
+              <stop offset="45%" stop-color="#367BFF"/>
+              <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <!-- Thruster flame -->
+          <path class="flame-outer" d="M29 104 Q40 152 51 104 Z" fill="url(#flameOuter)"/>
+          <path class="flame-inner" d="M34 104 Q40 134 46 104 Z" fill="#E8EDF7"/>
+          <!-- Side fins -->
+          <path d="M24 76 L9 100 L24 98 Z" fill="url(#rocketAccent)"/>
+          <path d="M56 76 L71 100 L56 98 Z" fill="url(#rocketAccent)"/>
+          <!-- Rocket body -->
+          <path d="M40 6 C54 24 58 54 58 96 L40 104 L22 96 C22 54 26 24 40 6 Z" fill="url(#rocketBody)"/>
+          <!-- Nose cone accent -->
+          <path d="M40 6 C46 14 50 24 52 34 L28 34 C30 24 34 14 40 6 Z" fill="url(#rocketAccent)"/>
+          <!-- Center stripe -->
+          <rect x="37" y="72" width="6" height="24" rx="3" fill="url(#rocketAccent)"/>
+          <!-- Cockpit window -->
+          <circle cx="40" cy="54" r="10.5" fill="#080B14" stroke="#8FB7FF" stroke-width="2.6"/>
+          <circle cx="37" cy="51" r="3" fill="#93B8FF" opacity="0.75"/>
+          <!-- Nozzle -->
+          <path d="M31 99 L49 99 L52 106 L28 106 Z" fill="#1F293D"/>
+        </svg>
+        <div class="rocket-smoke" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="rocket-hud">
+        <span class="mono-label rocket-eyebrow">IGNITION · T-MINUS <span id="rocketCountdown">3</span>s</span>
+        <strong class="rocket-title">Entering Utsav's Universe</strong>
+        <div class="rocket-progress-track">
+          <div class="rocket-progress-fill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+</body>
+</html>
